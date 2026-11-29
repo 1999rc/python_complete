@@ -36,7 +36,7 @@ class DBRecord(Record):
   def __repr__(self):
     if hasattr(self,'serial'):
       cls_name=self.__class__.__name__ 
-      return '<{} serial={!r}>'.format(cls_name,self.serial)
+      return f'<{cls_name} serial={self.serial}>'.format(cls_name,self.serial)
     else:
       return super().__repr__()
 class Event(DBRecord):
