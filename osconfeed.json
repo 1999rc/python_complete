@@ -1,0 +1,33 @@
+{"Schedule":
+ {"conferences": [{"serial":115}],
+  "events":[
+    {"serial":34505,
+     "name":"why schools don't use open source to tech progremming",
+     "event_types":"40-minute conference session",
+     "time_start":"2014-07-23 11:30:00",
+     "time stop":"2014-07-23 12:10:00",
+     "venue_serial":1462,
+     "description":"aside from the fact that high school programming...",
+     "website_url":"http://osconfeed.com/oscon2014/public/schedule/detail/34505",
+     "speakers":[157509],
+     "categories":["education"]}
+    ],
+    "speakers":[
+        {"serial":157509,
+        "name":"Raees chishty",
+        "phone":null,
+        "url":"http://mohommedraees@gmail.com/",
+        "position":"programming",
+        "affliation":null,
+        "twitter":null,
+        "bio":"Raees chishty programming..."}
+
+    ],
+    "venues":[
+        {"serial":1462,
+        "name":"F151",
+        "category":"conference venues"}
+
+    ]
+  }
+}
