@@ -1,6 +1,8 @@
 import asyncio
 import sys
+
 from charfinder import UnicodeNameIndex
+
 CRLF=b'\r\n'
 PROMPT=b'?>'
 index=UnicodeNameIndex()
@@ -19,7 +21,14 @@ def handler_queries(reader,writer):
         if query:
             if ord(query[:1])<32:
                 break
-            lines=list(index)
+            lines=list(index,find_descrition_strs(query))
+            if lines:
+                writer.writelines(line.encode()+ CRLF for line in lines)
+            writer.write(index.status(query,len(lines)).encode()+CRLF)
+            yield from writer.drain()
+            print(f'Sent {len(lines)} results')
+    print('closed the client socket')
+    writer.close()
 
 def main(address='127.0.0.1',port=2323):
     port=int(port)
