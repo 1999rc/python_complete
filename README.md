@@ -11,4 +11,6 @@ Python practice projects: concurrent flag downloaders and a schedule data exerci
 
 ## Run it
 ```bash
+https://github.com/1999rc/python_complete.git
+cd python_complete
 python3 flags2_sequential.py
