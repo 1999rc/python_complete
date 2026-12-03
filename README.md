@@ -1,4 +1,23 @@
 # python_complete
+
+Python practice from working through advanced Python poics.
+
+## Folders 
+
+| Folders | What's inside | 
+|--|--|
+|`concurrency/`:threads,process and asyncio:flag downloaders,spinners,taxi simulator,char finder |
+|`descriptors/`Descriptors and managed attributes:the `bulkfood` version,`model_*`files |
+|`dynamic_attr/`| Dynamic attributes,properties and the`osconfeed`JSON data |
+|`metaprogramming/`|`evalmeta.py` and `evalsupport.py`|
+|`misc/`|Smaller scripts that don't fit elsewhere |
+
+## Running the code 
+Some scripts read data files from their own folder,so`cd` into the folder first:
+
+```bash 
+cd dynamic_attrs 
+python3 osconfeed.py
 Python practice projects: concurrent flag downloaders and a schedule data exercise.
 
 ## Contents
