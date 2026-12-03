@@ -2,7 +2,8 @@
 Python practice projects: concurrent flag downloaders and a schedule data exercise.
 
 ## Contents
-- [flags2_sequential.py](flags2_sequential.py): downloads flags one by one
+- [flags2_sequential.py](flags2_sequential.py): downloads  flags one by one
+- flags.py: sequential downloads scrips.Some function will be reused by the other scripts
 - [flags2_common.py](flags2_common.py): shared helpers
 - [schedule2.py](schedule.py): data model
 - [tests_schedule1.py](tests_schedule1.py): tests for the schedule code
