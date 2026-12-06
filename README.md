@@ -28,7 +28,7 @@ Python practice projects: concurrent flag downloaders and a schedule data exerci
 - [schedule2.py](schedule.py): data model
 - [tests_schedule1.py](tests_schedule1.py): tests for the schedule code
 - [bulkfood_v7.py](https://github.com/1999rc/python_complete/blob/main/bulkfood_v7.py)
-- [coroaverager.py](coroaverager.py): coroutine that keeps a running average
+- [coroaverager.py](coroaverager.py): coroutine that keeps a running average use of try/finally to perform actions coroutine termination.
 - [beginners.py](beginners.py)   
 
 ## Run it

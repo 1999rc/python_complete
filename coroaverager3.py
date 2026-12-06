@@ -1,4 +1,11 @@
-
+class DemoException(Exception):
+    '''An exception type for the demonstration
+    '''
+def demo_finally():
+    print('-> coroutine started')
+    try:
+        while True:
+            
 from collections import namedtuple
 Result=namedtuple('Result','count average')
 def averager():
