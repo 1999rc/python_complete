@@ -31,6 +31,7 @@ Python practice projects: concurrent flag downloaders and a schedule data exerci
 - [coroaverager.py](coroaverager.py): coroutine that keeps a running average use of try/finally to perform actions coroutine termination.
 - [beginners.py](beginners.py)  
 - [coro_exc_demo.py](coro_exc_demo.py)
+- [symbols.py](symbols.py) list comrehensoin method in Python
 :Activating closing demo_exc_handling without an exception 
 - Almost all code in this project work with any Python 3.x compatibale interpreter,including PyPy3 2.4.0 which is compatible with Python 3.2.5 the examples using yiled from and asyncio,which are only available in Python 3.3 or later.
 ## Run it
