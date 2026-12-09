@@ -32,7 +32,7 @@ Python practice projects: concurrent flag downloaders and a schedule data exerci
 - [beginners.py](beginners.py)  
 - [coro_exc_demo.py](coro_exc_demo.py)
 - [symbols.py](symbols.py) list comrehensoin method in Python
-- [tuple_unpack.py](tuple_unpack.py) Tuple unpacking methods
+- [tuple_unpack.py](tuple_unpack.py) Tuple unpacking methods and nested tuple unpacking
 :Activating closing demo_exc_handling without an exception 
 - Almost all code in this project work with any Python 3.x compatibale interpreter,including PyPy3 2.4.0 which is compatible with Python 3.2.5 the examples using yiled from and asyncio,which are only available in Python 3.3 or later.
 ## Run it
