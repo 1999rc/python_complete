@@ -2,7 +2,7 @@
 
 Python practice from working through advanced Python poics.
 
-"Start if useful"
+"Star if useful"
 ## Folders 
 
 | Folders | What's inside | 
